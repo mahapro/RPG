@@ -1,0 +1,6 @@
+name: DeathHeadPing
+version: '${version}'
+main: com.example.deathheadping.DeathHeadPing
+api-version: '26.3'
+author: you
+description: 죽으면 머리를 드롭하고, TAB 목록에 핑을 표시합니다.
